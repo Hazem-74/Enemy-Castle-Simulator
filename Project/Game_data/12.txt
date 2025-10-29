@@ -1,0 +1,530 @@
+Current Time Step: 12
+Castle data: 
+Health: 19.057773
+Max Health: 20.000000
+Health Threshold: 5.000000
+Status: Active
+Freezing Threshold: 4.000000
+Ice Accumulated: 3.808476
+Power: 60
+N: 3
+Number of Super Soldiers: 3
+-------------------------------- 
+Active Enemies data:
+ID: 28
+Arrival Time: 1
+Distance: 12.000000
+Max Health: 28.000000
+Current Health: 25.000000
+Speed: 4.000000
+Power: 1
+Reload Period: 3
+Reload Counter: 0
+Ice Accumulated: 0.000000
+Freezing Threshold: 15.000000
+Melting Rate: 0.462963
+Status: Active
+Type: Freezer
+First Shot time: 1
+Killed time: 0
+
+ID: 2
+Arrival Time: 2
+Distance: 49.000000
+Max Health: 12.000000
+Current Health: 12.000000
+Speed: 1.000000
+Power: 1
+Reload Period: 1
+Reload Counter: 1
+Ice Accumulated: 0.000000
+Freezing Threshold: 7.000000
+Melting Rate: 0.545455
+Status: Active
+Type: Freezer
+First Shot time: 0
+Killed time: 0
+
+ID: 3
+Arrival Time: 2
+Distance: 38.000000
+Max Health: 24.000000
+Current Health: 24.000000
+Speed: 2.000000
+Power: 2
+Reload Period: 3
+Reload Counter: 1
+Ice Accumulated: 0.000000
+Freezing Threshold: 14.000000
+Melting Rate: 0.545455
+Status: Active
+Type: Healer
+First Shot time: 0
+Killed time: 0
+
+ID: 4
+Arrival Time: 2
+Distance: 27.000000
+Max Health: 12.000000
+Current Health: 12.000000
+Speed: 3.000000
+Power: 4
+Reload Period: 1
+Reload Counter: 1
+Ice Accumulated: 0.000000
+Freezing Threshold: 10.000000
+Melting Rate: 0.750000
+Status: Active
+Type: Freezer
+First Shot time: 0
+Killed time: 0
+
+ID: 7
+Arrival Time: 2
+Distance: 16.000000
+Max Health: 30.000000
+Current Health: 30.000000
+Speed: 4.000000
+Power: 2
+Reload Period: 1
+Reload Counter: 1
+Ice Accumulated: 0.000000
+Freezing Threshold: 17.000000
+Melting Rate: 0.535714
+Status: Active
+Type: Freezer
+First Shot time: 0
+Killed time: 0
+
+ID: 8
+Arrival Time: 2
+Distance: 27.000000
+Max Health: 12.000000
+Current Health: 12.000000
+Speed: 3.000000
+Power: 4
+Reload Period: 1
+Reload Counter: 1
+Ice Accumulated: 0.000000
+Freezing Threshold: 10.000000
+Melting Rate: 0.750000
+Status: Active
+Type: Freezer
+First Shot time: 0
+Killed time: 0
+
+ID: 10
+Arrival Time: 2
+Distance: 38.000000
+Max Health: 15.000000
+Current Health: 15.000000
+Speed: 2.000000
+Power: 1
+Reload Period: 3
+Reload Counter: 1
+Ice Accumulated: 0.000000
+Freezing Threshold: 8.500000
+Melting Rate: 0.535714
+Status: Active
+Type: Healer
+First Shot time: 0
+Killed time: 0
+
+ID: 11
+Arrival Time: 2
+Distance: 16.000000
+Max Health: 30.000000
+Current Health: 30.000000
+Speed: 4.000000
+Power: 2
+Reload Period: 1
+Reload Counter: 1
+Ice Accumulated: 0.000000
+Freezing Threshold: 17.000000
+Melting Rate: 0.535714
+Status: Active
+Type: Freezer
+First Shot time: 0
+Killed time: 0
+
+ID: 12
+Arrival Time: 2
+Distance: 49.000000
+Max Health: 13.000000
+Current Health: 13.000000
+Speed: 1.000000
+Power: 4
+Reload Period: 2
+Reload Counter: 1
+Ice Accumulated: 0.000000
+Freezing Threshold: 10.500000
+Melting Rate: 0.722222
+Status: Active
+Type: Healer
+First Shot time: 0
+Killed time: 0
+
+ID: 16
+Arrival Time: 2
+Distance: 38.000000
+Max Health: 30.000000
+Current Health: 30.000000
+Speed: 2.000000
+Power: 4
+Reload Period: 1
+Reload Counter: 1
+Ice Accumulated: 0.000000
+Freezing Threshold: 19.000000
+Melting Rate: 0.576923
+Status: Active
+Type: Freezer
+First Shot time: 0
+Killed time: 0
+
+ID: 18
+Arrival Time: 2
+Distance: 27.000000
+Max Health: 18.000000
+Current Health: 18.000000
+Speed: 3.000000
+Power: 3
+Reload Period: 2
+Reload Counter: 1
+Ice Accumulated: 0.000000
+Freezing Threshold: 12.000000
+Melting Rate: 0.600000
+Status: Active
+Type: Healer
+First Shot time: 0
+Killed time: 0
+
+ID: 19
+Arrival Time: 2
+Distance: 16.000000
+Max Health: 14.000000
+Current Health: 14.000000
+Speed: 4.000000
+Power: 2
+Reload Period: 1
+Reload Counter: 0
+Ice Accumulated: 0.000000
+Freezing Threshold: 9.000000
+Melting Rate: 0.583333
+Status: Active
+Type: Freezer
+First Shot time: 0
+Killed time: 0
+
+ID: 21
+Arrival Time: 2
+Distance: 38.000000
+Max Health: 16.000000
+Current Health: 16.000000
+Speed: 2.000000
+Power: 1
+Reload Period: 3
+Reload Counter: 1
+Ice Accumulated: 0.000000
+Freezing Threshold: 9.000000
+Melting Rate: 0.533333
+Status: Active
+Type: Healer
+First Shot time: 0
+Killed time: 0
+
+ID: 22
+Arrival Time: 2
+Distance: 16.000000
+Max Health: 12.000000
+Current Health: 12.000000
+Speed: 4.000000
+Power: 3
+Reload Period: 1
+Reload Counter: 0
+Ice Accumulated: 0.000000
+Freezing Threshold: 9.000000
+Melting Rate: 0.666667
+Status: Active
+Type: Freezer
+First Shot time: 0
+Killed time: 0
+
+ID: 24
+Arrival Time: 2
+Distance: 49.000000
+Max Health: 17.000000
+Current Health: 17.000000
+Speed: 1.000000
+Power: 4
+Reload Period: 3
+Reload Counter: 1
+Ice Accumulated: 0.000000
+Freezing Threshold: 12.500000
+Melting Rate: 0.653846
+Status: Active
+Type: Healer
+First Shot time: 0
+Killed time: 0
+
+ID: 25
+Arrival Time: 2
+Distance: 16.000000
+Max Health: 24.000000
+Current Health: 24.000000
+Speed: 4.000000
+Power: 2
+Reload Period: 1
+Reload Counter: 0
+Ice Accumulated: 0.000000
+Freezing Threshold: 14.000000
+Melting Rate: 0.545455
+Status: Active
+Type: Freezer
+First Shot time: 0
+Killed time: 0
+
+ID: 27
+Arrival Time: 2
+Distance: 27.000000
+Max Health: 22.000000
+Current Health: 22.000000
+Speed: 3.000000
+Power: 2
+Reload Period: 2
+Reload Counter: 1
+Ice Accumulated: 0.000000
+Freezing Threshold: 13.000000
+Melting Rate: 0.550000
+Status: Active
+Type: Healer
+First Shot time: 0
+Killed time: 0
+
+ID: 30
+Arrival Time: 2
+Distance: 49.000000
+Max Health: 20.000000
+Current Health: 20.000000
+Speed: 1.000000
+Power: 3
+Reload Period: 1
+Reload Counter: 1
+Ice Accumulated: 0.000000
+Freezing Threshold: 13.000000
+Melting Rate: 0.588235
+Status: Active
+Type: Healer
+First Shot time: 0
+Killed time: 0
+
+ID: 13
+Arrival Time: 3
+Distance: 30.000000
+Max Health: 22.000000
+Current Health: 22.000000
+Speed: 3.000000
+Power: 2
+Reload Period: 3
+Reload Counter: 3
+Ice Accumulated: 0.000000
+Freezing Threshold: 13.000000
+Melting Rate: 0.550000
+Status: Active
+Type: Freezer
+First Shot time: 0
+Killed time: 0
+
+ID: 15
+Arrival Time: 4
+Distance: 24.000000
+Max Health: 28.000000
+Current Health: 28.000000
+Speed: 4.000000
+Power: 2
+Reload Period: 2
+Reload Counter: 0
+Ice Accumulated: 0.000000
+Freezing Threshold: 16.000000
+Melting Rate: 0.538462
+Status: Active
+Type: Healer
+First Shot time: 0
+Killed time: 0
+
+ID: 6
+Arrival Time: 5
+Distance: 44.000000
+Max Health: 15.000000
+Current Health: 15.000000
+Speed: 2.000000
+Power: 1
+Reload Period: 3
+Reload Counter: 0
+Ice Accumulated: 0.000000
+Freezing Threshold: 8.500000
+Melting Rate: 0.535714
+Status: Active
+Type: Healer
+First Shot time: 0
+Killed time: 0
+
+ID: 23
+Arrival Time: 5
+Distance: 36.000000
+Max Health: 19.000000
+Current Health: 17.666667
+Speed: 3.000000
+Power: 2
+Reload Period: 2
+Reload Counter: 1
+Ice Accumulated: 0.000000
+Freezing Threshold: 11.500000
+Melting Rate: 0.519608
+Status: Active
+Type: Fighter
+First Shot time: 7
+Killed time: 0
+
+-------------------------------- 
+Frozen Enemies data:
+ID: 1
+Arrival Time: 2
+Distance: 54.000000
+Max Health: 13.000000
+Current Health: 10.777778
+Speed: 3.000000
+Power: 3
+Reload Period: 2
+Reload Counter: 1
+Ice Accumulated: 39.350000
+Freezing Threshold: 9.500000
+Melting Rate: 0.538889
+Status: Frosted
+Type: Fighter
+First Shot time: 0
+Killed time: 0
+
+ID: 9
+Arrival Time: 2
+Distance: 58.000000
+Max Health: 10.000000
+Current Health: 7.931034
+Speed: 1.000000
+Power: 2
+Reload Period: 2
+Reload Counter: 1
+Ice Accumulated: 39.375000
+Freezing Threshold: 7.000000
+Melting Rate: 0.495690
+Status: Frosted
+Type: Fighter
+First Shot time: 0
+Killed time: 0
+
+ID: 17
+Arrival Time: 2
+Distance: 54.000000
+Max Health: 21.000000
+Current Health: 18.777778
+Speed: 2.000000
+Power: 1
+Reload Period: 3
+Reload Counter: 1
+Ice Accumulated: 39.475000
+Freezing Threshold: 11.500000
+Melting Rate: 0.469444
+Status: Frosted
+Type: Fighter
+First Shot time: 3
+Killed time: 0
+
+ID: 5
+Arrival Time: 3
+Distance: 58.000000
+Max Health: 10.000000
+Current Health: 8.965517
+Speed: 1.000000
+Power: 2
+Reload Period: 2
+Reload Counter: 1
+Ice Accumulated: 78.750000
+Freezing Threshold: 7.000000
+Melting Rate: 0.560345
+Status: Frosted
+Type: Fighter
+First Shot time: 0
+Killed time: 0
+
+ID: 26
+Arrival Time: 2
+Distance: 52.000000
+Max Health: 14.000000
+Current Health: 11.692308
+Speed: 2.000000
+Power: 3
+Reload Period: 1
+Reload Counter: 0
+Ice Accumulated: 39.363636
+Freezing Threshold: 10.000000
+Melting Rate: 0.531469
+Status: Frosted
+Type: Fighter
+First Shot time: 3
+Killed time: 0
+
+ID: 29
+Arrival Time: 2
+Distance: 52.000000
+Max Health: 11.000000
+Current Health: 8.692308
+Speed: 2.000000
+Power: 4
+Reload Period: 2
+Reload Counter: 2
+Ice Accumulated: 39.214286
+Freezing Threshold: 9.500000
+Melting Rate: 0.620879
+Status: Frosted
+Type: Fighter
+First Shot time: 0
+Killed time: 0
+
+ID: 14
+Arrival Time: 2
+Distance: 48.000000
+Max Health: 16.000000
+Current Health: 14.750000
+Speed: 2.000000
+Power: 3
+Reload Period: 1
+Reload Counter: 0
+Ice Accumulated: 39.384615
+Freezing Threshold: 11.000000
+Melting Rate: 0.567308
+Status: Frosted
+Type: Fighter
+First Shot time: 0
+Killed time: 0
+
+ID: 20
+Arrival Time: 2
+Distance: 39.000000
+Max Health: 25.000000
+Current Health: 23.461538
+Speed: 3.000000
+Power: 4
+Reload Period: 2
+Reload Counter: 2
+Ice Accumulated: 39.404762
+Freezing Threshold: 16.500000
+Melting Rate: 0.558608
+Status: Frosted
+Type: Fighter
+First Shot time: 3
+Killed time: 0
+
+-------------------------------- 
+Killed Enemies data:
+-------------------------------- 
+Game Result: ON_GOING
+-------------------------------- 

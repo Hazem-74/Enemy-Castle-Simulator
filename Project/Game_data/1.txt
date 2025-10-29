@@ -1,0 +1,37 @@
+Current Time Step: 1
+Castle data: 
+Health: 20.000000
+Max Health: 20.000000
+Health Threshold: 5.000000
+Status: Active
+Freezing Threshold: 4.000000
+Ice Accumulated: 0.035714
+Power: 60
+N: 3
+Number of Super Soldiers: 3
+-------------------------------- 
+Active Enemies data:
+ID: 28
+Arrival Time: 1
+Distance: 56.000000
+Max Health: 28.000000
+Current Health: 25.000000
+Speed: 4.000000
+Power: 1
+Reload Period: 3
+Reload Counter: 3
+Ice Accumulated: 0.000000
+Freezing Threshold: 15.000000
+Melting Rate: 0.462963
+Status: Active
+Type: Freezer
+First Shot time: 1
+Killed time: 0
+
+-------------------------------- 
+Frozen Enemies data:
+-------------------------------- 
+Killed Enemies data:
+-------------------------------- 
+Game Result: ON_GOING
+-------------------------------- 
